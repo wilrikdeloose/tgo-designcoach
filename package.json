@@ -1,0 +1,19 @@
+{
+  "name": "tgo-designcoach",
+  "version": "3.1.1",
+  "private": true,
+  "description": "TGO Designcoach - webversie met AI via de AI-gateway van Fontys ICT",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node src/build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
